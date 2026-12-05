@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ТЯГА — всё про машины</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".65" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d3a4b"/><stop offset="1" stop-color="#0a0f16"/></linearGradient>
+<radialGradient id="rim"><stop offset="0" stop-color="#F1F3F6"/><stop offset="1" stop-color="#8A929E"/></radialGradient>
+<radialGradient id="gnd"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".28" stop-color="#fff" stop-opacity=".24"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset=".78" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="lamp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#cfe6ff"/><stop offset="1" stop-color="#5b6b80"/></linearGradient>
+<linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3b4d"/><stop offset="1" stop-color="#7d0a16"/></linearGradient>
+</defs></svg>
+<header>
+  <a class="logo" href="#home">ТЯГА</a>
+  <nav id="navPub"><a href="#features">Возможности</a><a href="#how">Как это работает</a></nav><nav id="navApp" hidden><a href="#buy">Купить</a><a href="#rent">Аренда</a><a href="#match">Подбор</a><a href="#calc">Калькуляторы</a><a href="#service">Сервис</a><a href="#parts">Запчасти</a><a href="#sell">Продать</a></nav>
+  <div class="tools" id="toolsPub"><button id="signinBtn">Войти</button><button class="cta" id="signupBtn">Регистрация</button></div><div class="tools" id="toolsApp" hidden><button id="favBtn">Избранное <span id="fc">0</span></button><button id="cartBtn">Корзина <span id="cc">0</span></button><button id="meBtn">Профиль</button><button id="theme">Тема</button></div>
+  <i id="bar"></i>
+</header>
+
+<main id="top">
+<div class="view" data-v="home"><section class="hero">
+  <div class="in">
+    <h1>Найдите машину для своей дороги</h1>
+    <p>Покупка, аренда, продажа, сервис и запчасти в одном месте. Не знаете, что выбрать, — ответьте на три вопроса.</p>
+    <a class="btn cta-main" href="#signup" style="display:inline-block;text-decoration:none">Создать аккаунт</a>
+  </div>
+  <div class="stage" id="stage" title="Нажмите, чтобы включить или выключить фары"><div class="beam"></div></div>
+</section>
+<section class="s" id="features">
+  <h2>Всё, что нужно для машины, в одном аккаунте</h2>
+  <p class="lead">Зарегистрируйтесь один раз. Каждая задача живёт на своей странице, без длинных списков.</p>
+  <div class="cols">
+    <div><h3>Купить и арендовать</h3><p>Каталог с диагностикой, фильтрами и платежом в месяц. Одну и ту же машину можно купить или взять на день.</p></div>
+    <div><h3>Продать за минуту</h3><p>Оценка по году, пробегу и состоянию. Объявление сразу попадает в каталог.</p></div>
+    <div><h3>Сервис и запчасти</h3><p>Запись на ремонт с расчётом цены и поиск деталей по модели.</p></div>
+  </div>
+</section>
+<section class="s" id="how">
+  <h2>Как это работает</h2>
+  <div class="steps"><div><b>1. Создайте аккаунт</b><p>Имя, почта и пароль. Это занимает полминуты.</p></div><div><b>2. Выберите раздел</b><p>Купить, арендовать, продать, записаться в сервис или заказать запчасти.</p></div><div><b>3. Оставьте заявку</b><p>Менеджер или мастер позвонит и подтвердит детали.</p></div></div>
+</section>
+<section class="band"><h2>Готовы начать?</h2><a class="btn cta-main" href="#signup" style="display:inline-block;text-decoration:none">Создать аккаунт</a></section>
+</div>
+
+<div class="view" data-v="signup">
+<div class="auth">
+  <div class="authL"><h2>Один аккаунт для всех машин</h2><p>Избранное, заявки и ваши объявления хранятся в вашем профиле.</p></div>
+  <form id="authForm" novalidate>
+    <div class="tabs" id="authTabs"><button type="button" data-auth="up" aria-selected="true">Регистрация</button><button type="button" data-auth="in" aria-selected="false">Вход</button></div>
+    <label id="nameRow">Имя<input type="text" id="an" autocomplete="name"></label>
+    <label>Электронная почта<input type="text" id="ae" inputmode="email" autocomplete="email"></label>
+    <label>Пароль, от 6 символов<input type="password" id="ap" autocomplete="current-password"></label>
+    <label id="agreeRow" style="display:flex;gap:10px;align-items:center;font-weight:400;color:var(--ink)"><input type="checkbox" id="ag"> Согласен с условиями сервиса</label>
+    <p id="aerr" role="alert" style="color:var(--red);margin:0;min-height:1.5em"></p>
+    <button class="btn" id="asubmit" type="submit">Создать аккаунт</button>
+    <small style="color:var(--mut)">Данные аккаунта обрабатываются сервером. Пароль хранится в виде хэша.</small>
+  </form>
+</div></div>
+
+<div class="view" data-v="buy rent">
+<div style="padding:0 16px"><div class="panel">
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="f" id="form"></div>
+</div></div>
+<div class="wrap"><div class="brands" id="brands"></div></div>
+
+<section class="s" id="catalog">
+  <h2>Автомобили в наличии</h2>
+  <p class="lead">Проверенные машины с диагностикой. Одну и ту же можно купить или взять в аренду.</p>
+  <div class="cat">
+    <aside id="side">
+      <fieldset><legend>Кузов</legend>
+        <label><input type="radio" name="cat" value="Все" checked> Все</label><label><input type="radio" name="cat" value="Седан"> Седан</label><label><input type="radio" name="cat" value="SUV"> SUV</label><label><input type="radio" name="cat" value="Электро"> Электро</label><label><input type="radio" name="cat" value="Спорт"> Спорт</label><label><input type="radio" name="cat" value="Хэтчбек"> Хэтчбек</label><label><input type="radio" name="cat" value="Пикап"> Пикап</label></fieldset>
+      <fieldset><legend>Топливо</legend>
+        <label><input type="radio" name="fuel" value="Любое" checked> Любое</label><label><input type="radio" name="fuel" value="бензин"> Бензин</label><label><input type="radio" name="fuel" value="электро"> Электро</label></fieldset>
+      <fieldset><legend>Цена: <span id="fmv">любая</span></legend><input type="range" id="fm" min="10" max="60" step="1" value="60" aria-label="Максимальная цена"></fieldset>
+      <button class="btn k" id="reset" style="width:100%">Сбросить</button>
+    </aside>
+    <div>
+      <div class="top">
+        <button class="tb" data-mode="buy" aria-selected="true">Купить</button><button class="tb" data-mode="rent" aria-selected="false">Аренда</button>
+        <input type="text" id="cq" placeholder="Поиск по названию" aria-label="Поиск" style="max-width:220px;margin:6px 0"><span class="grow"></span><b id="found"></b>
+        <select id="sort" aria-label="Сортировка"><option value="">Сначала новые</option><option value="asc">Дешевле</option><option value="desc">Дороже</option><option value="km">Меньше пробег</option><option value="year">Новее</option></select>
+      </div>
+      <div id="tagBrand" style="padding-top:12px"></div>
+      <div id="grid"></div>
+    </div>
+  </div>
+</section>
+
+</div>
+<div class="view" data-v="match"><section class="dark" id="quiz"><div class="s">
+  <h2>Подбор за три вопроса</h2>
+  <p class="lead">Ответьте, и мы покажем машину из наличия, которая подходит лучше всего.</p>
+  <div id="quizBox"></div>
+</div></section>
+
+</div>
+<div class="view" data-v="calc"><section class="s" id="calc">
+  <h2>Посчитайте заранее</h2>
+  <p class="lead">Ежемесячный платёж по кредиту и стоимость аренды. Расчёт ориентировочный, ставка 18% годовых.</p>
+  <div class="two">
+    <div class="box" id="credit"><h3>Кредит на покупку</h3>
+      <label>Цена авто: <span id="cpv"></span><input type="range" id="cp" min="3" max="60" step="0.5" value="15"></label>
+      <label>Первый взнос: <span id="cdv"></span><input type="range" id="cd" min="0" max="70" step="5" value="20"></label>
+      <label>Срок, месяцев<select id="cn"><option>12</option><option>24</option><option selected>36</option><option>48</option><option>60</option></select></label>
+      <div><div class="out" id="cm"></div><small id="co" style="color:var(--mut)"></small></div></div>
+    <div class="box" id="rentCalc"><h3>Аренда</h3>
+      <label>Машина<select id="rc"></select></label>
+      <label>Дней: <span id="rdv"></span><input type="range" id="rd" min="1" max="30" value="3"></label>
+      <label style="display:flex;gap:10px;align-items:center;font-weight:400;color:var(--ink)"><input type="checkbox" id="ri"> Полная страховка, 3 000 ₸ в сутки</label>
+      <div><div class="out" id="rt"></div><small id="ro" style="color:var(--mut)"></small></div></div>
+  </div>
+</section>
+
+</div>
+<div class="view" data-v="service"><section class="s" id="service">
+  <h2>Сервис и ремонт</h2>
+  <p class="lead">Выберите работы и дату. Мастер позвонит и подтвердит время.</p>
+  <div class="two">
+    <div id="svc" style="border-top:1px solid var(--line)"></div>
+    <div class="box"><label>Дата визита<input type="date" id="sd"></label><div><small style="color:var(--mut)">Предварительная стоимость</small><div class="out" id="st"></div></div><div><button class="btn" id="book">Записаться</button></div></div>
+  </div>
+</section>
+
+</div>
+<div class="view" data-v="parts"><section class="s" id="parts">
+  <h2>Запчасти</h2>
+  <p class="lead">Найдите деталь по марке, модели или названию. Доставим завтра или заберёте сами.</p>
+  <div class="two" style="grid-template-columns:minmax(0,340px) 1fr;align-items:end;margin-bottom:8px"><label>Поиск<input type="text" id="pq" placeholder="Например, Camry или колодки"></label><div class="chips" id="pchips"></div></div>
+  <div id="plist" style="border-top:1px solid var(--line)"></div>
+</section>
+
+</div>
+<div class="view" data-v="sell"><section class="s" id="sell">
+  <h2>Продайте свою машину</h2>
+  <p class="lead">Узнайте примерную цену и сразу выставите объявление. Оно появится в каталоге.</p>
+  <div class="two">
+    <div class="box" id="sellForm">
+      <label>Марка и модель<input type="text" id="sn" placeholder="Например, Mazda 6"></label>
+      <div class="two" style="gap:12px"><label>Год<select id="sy"></select></label><label>Пробег, км<input type="number" id="sk" value="80000" min="0"></label></div>
+      <label>Состояние<select id="sc"><option>Отличное</option><option>Хорошее</option><option>Требует ремонта</option></select></label>
+      <label>Фото машины<input type="file" id="sf" accept="image/*"></label><img id="sprev" alt="Предпросмотр фото" hidden style="width:100%;max-height:220px;object-fit:cover">
+    </div>
+    <div class="box blk"><small style="color:#A0A0AA">Рыночная цена</small><div class="out" id="se"></div><p class="lead">Оценка по возрасту, пробегу и состоянию. Точную цену назовёт эксперт после осмотра.</p><div><button class="btn" id="pub">Выставить на продажу</button></div></div>
+  </div>
+</section>
+</div>
+<div class="view" data-v="favs"><section class="s"><h2>Избранное</h2><p class="lead">Машины, которые вы отметили сердечком.</p><div id="favList"></div></section></div>
+<div class="view" data-v="profile"><section class="s"><h2>Профиль</h2><p class="lead">Ваш аккаунт и активность.</p>
+  <div class="two"><div class="box"><h3 id="pname"></h3><p class="lead" id="pmail" style="margin:0"></p><div><button class="btn k" id="logout">Выйти</button></div></div><div class="box"><h3>Активность</h3><div id="pstat"></div></div><div class="box" style="grid-column:1/-1"><h3>История заявок</h3><div id="phist"></div></div></div>
+</section></div>
+</main>
+<footer>ТЯГА. Учебный проект: каталог и заявки подключаются к серверу при запуске приложения.</footer>
+<dialog id="dlg"><button class="x" data-close aria-label="Закрыть">×</button><div id="dbody"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "tyaga-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ТЯГА — автомобильный маркетплейс, учебный backend и DevOps-проект",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test",
+    "load": "k6 run scripts/load-test.k6.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "@electric-sql/pglite": "^0.6.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

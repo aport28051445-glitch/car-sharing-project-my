@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tyaga-site
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: tyaga-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+databases:
+  - name: tyaga-db
+    plan: free
